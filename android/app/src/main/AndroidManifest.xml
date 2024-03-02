@@ -1,7 +1,6 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.example.bmi_app">
-   <application
-        android:label="bmi_app"
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:label="bmi_flutter"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

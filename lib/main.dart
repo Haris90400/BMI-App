@@ -1,17 +1,21 @@
 import 'package:flutter/material.dart';
-import 'pallete.dart';
 import 'input_page.dart';
 
-void main() => runApp(BMICalculator());
+void main() {
+  runApp(bmiCalculator());
+}
 
-class BMICalculator extends StatelessWidget {
+class bmiCalculator extends StatelessWidget {
+  const bmiCalculator({super.key});
+
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      theme: ThemeData(
-        // ignore: deprecated_member_use
-        primarySwatch: Palette.kToDark,
-        canvasColor: Color(0xFF090C22),
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData.dark().copyWith(
+        useMaterial3: false,
+        primaryColor: Color(0xFF0A0E21),
+        scaffoldBackgroundColor: Color(0xFF0A0E21),
       ),
       home: InputPage(),
     );
