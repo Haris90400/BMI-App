@@ -1,4 +1,4 @@
-# bmi_app
+# bmi_flutter
 
 A new Flutter project.
 
